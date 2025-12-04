@@ -1,12 +1,54 @@
-# React + Vite
+ 🎬 Movie App (Netflix-Style)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive movie browsing application built with React, Tailwind CSS, and the TMDB API.
+Features include a watchlist, add-to-cart style saved movies, dynamic search, and clean UI inspired by streaming platforms.
 
-Currently, two official plugins are available:
+🚀 Live Demo: https://navinraj2405.github.io/movie-app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+ 
 
-## Expanding the ESLint configuration
+ 
+✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🔍 Live Search Bar – Search movies in real-time using TMDB API
+
+🎞️ Browse Popular Movies – Fetches trending & top-rated titles
+
+❤️ Watchlist Page – Save favorite movies to your personal list
+
+🛒 Add to Cart Page – Store selected movies similar to cart functionality
+
+📱 Fully Responsive UI – Optimized for mobile, tablet & desktop
+
+⚡ Fast & Modern UI – Built with React + Tailwind CSS
+
+🌐 Deployed with GitHub Pages
+
+🛠️ Tech Stack
+Technology	Purpose
+React.js	Frontend UI framework
+Tailwind CSS	Styling & responsive design
+TMDB API	Movie data fetching
+LocalStorage	Watchlist & cart persistence
+GitHub Pages	Deployment
+📦 Installation & Setup
+
+Clone the repository:
+
+git clone https://github.com/YOUR-GITHUB-USERNAME/movie-app.git
+cd movie-app
+
+
+Install dependencies:
+
+npm install
+
+
+Start development server:
+
+npm start
+
+
+Build for production:
+
+npm run build
